@@ -60,4 +60,6 @@ source("scripts/filnavn.R")
 R -e "install.packages(c('tidyverse', 'ggplot2', 'readxl', 'rmarkdown', 'dplyr', 'tidyr', 'stringr', 'lubridate', 'forcats', 'purrr', 'tibble', 'knitr', 'kableExtra', 'broom', 'car', 'lme4', 'emmeans', 'multcomp', 'psych', 'Hmisc', 'corrplot', 'ggpubr', 'patchwork', 'scales', 'janitor', 'skimr'), repos='https://cran.rstudio.com/')"
 ```
 
-Det tager et par minutter, vent til terminalen er færdig før du koder videre.
+Det tager noget tid, vent til terminalen er færdig før du koder videre.
+Det kan godt tage op mod 30 minutter, derfor det er vigtigt at bruge det samme codespace som før, på den måde undgår download.
+Du ved den er færdig når du ser en: ">"
