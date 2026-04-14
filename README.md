@@ -35,15 +35,9 @@ Efter et øjeblik åbner et kodeeditor-vindue direkte i browseren — det er her
 Første gang du åbner Codespace skal du installere de pakker projektet bruger.
 
 1. Find **Terminal** nederst i vinduet (eller åbn den via `Terminal → New Terminal`)
-2. Skriv `R` og tryk Enter — så starter R
-3. Kopier følgende ind og tryk Enter:
+2. Skriv `R` og tryk Enter, så starter R
+(Jeg burde have gjort sådan at du ikke behøver installere noget, men hvis det ikke fungerer skal du gå ned til: "Hvis pakkerne ikke er installeret!!!")
 
-```r
-install.packages(c("tidyverse", "ggplot2", "readxl"))
-```
-
-*Det skal kun gøres første gang. Næste gang du åbner Codespace er pakkerne der stadig.*
-*Du skal dog downloade igen, hvis du starter/genstarter codespace*
 ---
 
 ## Trin 3: Sådan kører du et script
