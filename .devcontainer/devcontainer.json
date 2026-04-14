@@ -1,7 +1,7 @@
 {
   "name": "R Statistik",
   "image": "mcr.microsoft.com/devcontainers/r:latest",
-  "postCreateCommand": "R -e \"install.packages(c('tidyverse', 'ggplot2', 'readxl'), repos='https://cran.rstudio.com/')\"",
+  "postCreateCommand": "R -e \"install.packages(c('tidyverse', 'ggplot2', 'readxl', 'rmarkdown'), repos='https://cran.rstudio.com/')\"",
   "customizations": {
     "vscode": {
       "extensions": [
