@@ -43,7 +43,7 @@ install.packages(c("tidyverse", "ggplot2", "readxl"))
 ```
 
 *Det skal kun gøres første gang. Næste gang du åbner Codespace er pakkerne der stadig.*
-*Du kan dog downloade igen, hvis der er nogen problemer.*
+*Du skal dog downloade igen, hvis du starter/genstarter codespace*
 ---
 
 ## Trin 3: Sådan kører du et script
