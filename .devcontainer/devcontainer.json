@@ -1,7 +1,7 @@
 {
   "name": "R Statistik",
   "image": "mcr.microsoft.com/devcontainers/r:latest",
-  "postCreateCommand": "R -e \"install.packages(c('tidyverse', 'ggplot2', 'readxl', 'rmarkdown'), repos='https://cran.rstudio.com/')\"",
+  "postCreateCommand": "R -e \"install.packages(c('tidyverse', 'ggplot2', 'readxl', 'rmarkdown', 'dplyr', 'tidyr', 'stringr', 'lubridate', 'forcats', 'purrr', 'tibble', 'knitr', 'kableExtra', 'broom', 'car', 'lme4', 'emmeans', 'multcomp', 'psych', 'Hmisc', 'corrplot', 'ggpubr', 'patchwork', 'scales', 'janitor', 'skimr'), repos='https://cran.rstudio.com/')\"",
   "customizations": {
     "vscode": {
       "extensions": [
