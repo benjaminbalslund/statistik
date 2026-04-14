@@ -57,3 +57,13 @@ source("scripts/filnavn.R")
 ```
 
 4. Resultater gemmes automatisk i `output/`
+
+## Hvis pakkerne ikke er installeret!!!
+
+Åbn terminalen og kør følgende kommando:
+
+```bash
+R -e "install.packages(c('tidyverse', 'ggplot2', 'readxl', 'rmarkdown', 'dplyr', 'tidyr', 'stringr', 'lubridate', 'forcats', 'purrr', 'tibble', 'knitr', 'kableExtra', 'broom', 'car', 'lme4', 'emmeans', 'multcomp', 'psych', 'Hmisc', 'corrplot', 'ggpubr', 'patchwork', 'scales', 'janitor', 'skimr'), repos='https://cran.rstudio.com/')"
+```
+
+Det tager et par minutter, vent til terminalen er færdig før du koder videre.
